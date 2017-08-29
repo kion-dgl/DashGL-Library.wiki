@@ -25,6 +25,7 @@ Application Interface Definitions for 4x4 matrices
 ```
 
 ![mat4 copy](https://github.com/kion-dgl/DashGL/blob/master/fig/mat4_copy.png?raw=true)
+
 ```
 void mat4_copy(mat4 a, mat4 m) {
 	
@@ -49,6 +50,7 @@ void mat4_copy(mat4 a, mat4 m) {
 ```
 
 ![mat4 identity](https://github.com/kion-dgl/DashGL/blob/master/fig/mat4_identity.png?raw=true)
+
 ```
 void mat4_identity(mat4 m) {
 	
