@@ -1,10 +1,11 @@
 Application Interface for Vertex 3
 
--vec3_subtract
--vec3_cross_multiply
--vec3_normalize
+* vec3_subtract
+* vec3_cross_multiply
+* vec3_normalize
 
-```void vec3_subtract(vec3 a, vec3 b, vec3 v) {
+```
+void vec3_subtract(vec3 a, vec3 b, vec3 v) {
 	
 	vec3 tmp;
 
@@ -20,7 +21,8 @@ Application Interface for Vertex 3
 ```
 
 
-```void vec3_cross_multiply(vec3 a, vec3 b, vec3 v) {
+```
+void vec3_cross_multiply(vec3 a, vec3 b, vec3 v) {
 	
 	vec3 tmp;
 
@@ -35,7 +37,8 @@ Application Interface for Vertex 3
 }
 ```
 
-```void vec3_normalize(vec3 a, vec3 v) {
+```
+void vec3_normalize(vec3 a, vec3 v) {
 
 	float p;
 
