@@ -1,8 +1,8 @@
 Application Interface for Vertex 3
 
-vec3_subtract
-vec3_cross_multiply
-vec3_normalize
+-vec3_subtract
+-vec3_cross_multiply
+v-ec3_normalize
 
 ```void vec3_subtract(vec3 a, vec3 b, vec3 v) {
 	
