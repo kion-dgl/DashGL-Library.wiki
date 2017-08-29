@@ -135,3 +135,17 @@ void mat4_rotate_z(float z, mat4 m) {
 
 }
 ```
+
+```
+void mat4_rotate(vec3 r, mat4 m) {
+
+	mat4 rot_x, rot_y, rot_z;
+	mat4_rotate_x(r[0], rot_x);
+	mat4_rotate_y(r[1], rot_y);
+	mat4_rotate_z(r[2], rot_z);
+
+	mat4_multiply(rot_x, rot_y, m);
+	mat4_multiply(m, rot_z, m);
+
+}
+```
