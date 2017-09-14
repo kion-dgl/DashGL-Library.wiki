@@ -1,10 +1,11 @@
-### Description:
+### Description
 Normalizes a Vector 3. 
 
-### Arguments:   
+### Arguments  
 * vec3 a - the vec3 variable to be normalized 
 * vec3 v - the normalized vec3 variable to be copied into
 
+### Source Code
 ```
 void vec3_normalize(vec3 a, vec3 v) {
 
