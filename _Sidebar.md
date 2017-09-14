@@ -1,3 +1,7 @@
+Vector 3
+* CrossMultiply
+* Subtract
+
 Matrix 3x3
 * Constants
 * Identity
@@ -7,10 +11,12 @@ Matrix 3x3
 * Rotate Y
 * Rotate XY
 * Transform
+* Multiply
 
 Matrix 4x4
 * Constants
 * Identity
+* Multiply
 * Scale
 * Translate
 * Rotate X
