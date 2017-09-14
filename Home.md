@@ -4,7 +4,7 @@ DashGL (Dash Graphics Library)
 * compatible with OpenGL
 * MIT License
 
-Name Spaces
+Name Spaces & Types
 * vec3
 * mat3
 * mat4
