@@ -1,6 +1,6 @@
 ### Vector 3
-* CrossMultiply
 * Subtract
+* CrossMultiply
 
 ***
 
