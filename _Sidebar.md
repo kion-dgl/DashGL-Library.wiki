@@ -32,4 +32,4 @@
 * Rotate XYZ
 * Transform
 * LookAt
-* Orthograph
+* Orthographic
