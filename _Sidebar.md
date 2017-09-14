@@ -4,7 +4,7 @@
 ***
 
 ### Vector 3
-* Subtract
+* [Subtract](https://github.com/kion-dgl/DashGL/wiki/Vector3-Subtract)
 * [Normalize](https://github.com/kion-dgl/DashGL/wiki/Vector3-Normalize)
 * CrossMultiply
 
