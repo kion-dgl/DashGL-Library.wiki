@@ -5,6 +5,7 @@
 
 ### Vector 3
 * Subtract
+* Normalize
 * CrossMultiply
 
 ***
