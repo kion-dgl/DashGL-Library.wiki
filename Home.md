@@ -13,3 +13,4 @@ Memory management
 * malloc is not used
 * functions use the pattern ([a, b], result)
 * variable to be copied into always last argument
+* underscore styling (similar to gtk)
