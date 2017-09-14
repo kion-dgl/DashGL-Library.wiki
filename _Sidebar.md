@@ -1,5 +1,5 @@
 ### DashGL
-* [Overview](https://github.com/kion-dgl/DashGL/wiki/DashGL-Overview)
+* [Home](https://github.com/kion-dgl/DashGL/wiki)
 
 ***
 
