@@ -1,8 +1,9 @@
+### Description:
 Normalizes a Vector 3. 
 
-Arguments are:   
-vec3 a - the vec3 to be normalized 
-vec3 v - the vec3 variable to be copied into
+### Arguments:   
+1. vec3 a - the vec3 to be normalized 
+2. vec3 v - the vec3 variable to be copied into
 
 ```
 void vec3_normalize(vec3 a, vec3 v) {
