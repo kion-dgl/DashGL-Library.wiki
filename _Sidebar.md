@@ -10,7 +10,6 @@
 ***
 
 ### Matrix 3x3
-* Constants
 * Identity
 * Scale
 * Translate
@@ -23,7 +22,6 @@
 ***
 
 ### Matrix 4x4
-* Constants
 * Identity
 * Multiply
 * Scale
