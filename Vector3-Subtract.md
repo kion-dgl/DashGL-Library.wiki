@@ -1,11 +1,12 @@
 ### Description
 Subtracts one vec3 from another vec3
 
-### Arguments:
+### Arguments
 * vec3 a the minuend
 * vec3 b the subtrahend
 * vec3 v the result
 
+### Source Code
 ```
 void vec3_subtract(vec3 a, vec3 b, vec3 v) {
 	
