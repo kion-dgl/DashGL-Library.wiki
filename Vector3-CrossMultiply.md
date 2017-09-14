@@ -1,11 +1,12 @@
-### Description:
+### Description
 Cross Multiplies a vec3 by another
 
-### Arguments:
+### Arguments
 * vec3 a factor
 * vec3 b factor
 * vec3 v product
 
+### Source Code
 ```
 void vec3_cross_multiply(vec3 a, vec3 b, vec3 v) {
 	
