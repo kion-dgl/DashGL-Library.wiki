@@ -1,8 +1,10 @@
-Vector 3
+### Vector 3
 * CrossMultiply
 * Subtract
 
-Matrix 3x3
+***
+
+### Matrix 3x3
 * Constants
 * Identity
 * Scale
@@ -13,7 +15,9 @@ Matrix 3x3
 * Transform
 * Multiply
 
-Matrix 4x4
+***
+
+### Matrix 4x4
 * Constants
 * Identity
 * Multiply
