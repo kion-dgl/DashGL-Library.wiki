@@ -1,10 +1,12 @@
 ![mat4 identity](https://github.com/kion-dgl/DashGL/blob/master/fig/mat4_identity.png?raw=true)
 
-### Description:
+### Description
 Overwrites a provided matrix with an identity matrix.
 
-### Arguments:
+### Arguments
 * mat4 m - the matrix provided to be overwritten
+
+### Source
 
 ```
 void mat4_identity(mat4 m) {
