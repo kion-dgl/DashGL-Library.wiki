@@ -5,33 +5,6 @@
 * mat4_rotate_z
 * mat4_rotate
 
-![mat4 scale](https://github.com/kion-dgl/DashGL/blob/master/fig/mat4_scale.png?raw=true)
-
-```
-void mat4_scale(vec3 s, mat4 m) {
-
-	m[M_00] = s[0];
-	m[M_01] = 0.0f;
-	m[M_02] = 0.0f;
-	m[M_03] = 0.0f;
-
-	m[M_10] = 0.0f;
-	m[M_11] = s[1];
-	m[M_12] = 0.0f;
-	m[M_13] = 0.0f;
-
-	m[M_20] = 0.0f;
-	m[M_21] = 0.0f;
-	m[M_22] = s[2];
-	m[M_23] = 0.0f;
-
-	m[M_30] = 0.0f;
-	m[M_31] = 0.0f;
-	m[M_32] = 0.0f;
-	m[M_33] = 1.0f;
-
-}
-```
 
 ![mat4 translate](https://github.com/kion-dgl/DashGL/blob/master/fig/mat4_translate.png?raw=true)
 
