@@ -28,7 +28,7 @@
 * [Multiply](https://github.com/kion-dgl/DashGL/wiki/Matrix4-Multiply)
 * [Scale](https://github.com/kion-dgl/DashGL/wiki/Matrix4-Scale)
 * [Translate](https://github.com/kion-dgl/DashGL/wiki/Matrix4-Translate)
-* Rotate X
+* [Rotate X](https://github.com/kion-dgl/DashGL/wiki/Matrix4-RotateX)
 * Rotate Y
 * Rotate Z
 * Rotate XYZ
