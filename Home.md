@@ -5,9 +5,10 @@ DashGL (Dash Graphics Library)
 * MIT License
 
 Name Spaces & Types
-* vec3
-* mat3
-* mat4
+* vec2 : typedef float vec2[2];
+* vec3 : typedef float vec3[3];
+* mat3 : typedef float vec3[9];
+* mat4 : typedef float vec3[16];
 
 Memory management
 * malloc is not used
