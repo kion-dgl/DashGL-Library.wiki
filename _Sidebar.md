@@ -1,5 +1,10 @@
 ### DashGL
 * [Home](https://github.com/kion-dgl/DashGL/wiki)
+* Shaders
+* Vector2
+* Vector3
+* Vector4
+* Matrix4x4
 
 ***
 
