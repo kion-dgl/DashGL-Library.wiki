@@ -10,18 +10,6 @@
 
 ***
 
-### Matrix 3x3
-* Identity
-* Scale
-* Translate
-* Rotate X
-* Rotate Y
-* Rotate XY
-* Transform
-* Multiply
-
-***
-
 ### Matrix 4x4
 * [Constants](https://github.com/kion-dgl/DashGL/wiki/Matrix4-Constants)
 * [Identity](https://github.com/kion-dgl/DashGL/wiki/Matrix4-Identity)
